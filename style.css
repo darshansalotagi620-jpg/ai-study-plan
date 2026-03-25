@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+  min-height: 100vh;
+  padding: 30px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.form-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-box input,
+.form-box select,
+.form-box button {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.form-box button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  grid-column: span 2;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #1d4ed8;
+}
+
+.filter-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-box button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #e0e7ff;
+  color: #1e3a8a;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-box button:hover {
+  background: #c7d2fe;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-card {
+  background: #f8fafc;
+  border-left: 6px solid #2563eb;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.task-card.completed {
+  opacity: 0.7;
+  text-decoration: line-through;
+  border-left-color: green;
+}
+
+.task-card h3 {
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.task-card p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.task-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.task-actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.complete-btn {
+  background: #16a34a;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.high {
+  color: red;
+  font-weight: bold;
+}
+
+.medium {
+  color: orange;
+  font-weight: bold;
+}
+
+.low {
+  color: green;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .form-box {
+    grid-template-columns: 1fr;
+  }
+
+  .form-box button {
+    grid-column: span 1;
+  }
+}
